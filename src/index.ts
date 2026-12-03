@@ -89,8 +89,8 @@ const server = http.createServer(app);
 
 server.listen(port, () => {
   console.log(`Bot server is working on port ${port}`);
-  void pingFirstTelegramBot();
-  setInterval(() => void pingFirstTelegramBot(), healthPingIntervalMs).unref();
+/*  void pingFirstTelegramBot();
+  setInterval(() => void pingFirstTelegramBot(), healthPingIntervalMs).unref();*/
 });
 
 app.get(["/health", "/SagePosterhealth"], (_req, res) => {
